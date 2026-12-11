@@ -1,6 +1,6 @@
 name: charmed-kafka-ui
 base: core24
-version: '1.5.0'
+version: '1.5.1'
 summary: Charmed Kafka UI for Charmed Operators
 description: |
   This is a snap that provides `kafbat/kafka-ui`, intended for use in the Charmed Kafka UI Charmed Operator.
@@ -42,6 +42,7 @@ parts:
   kafka-ui:
     plugin: nil
     source: https://github.com/kafbat/kafka-ui.git
+    source-tag: v1.5.1
     build-packages:
     - openjdk-25-jdk
     override-pull: |
